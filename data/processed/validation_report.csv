@@ -1,0 +1,8 @@
+Dataset,Rows,Columns,Duplicate Rows,Missing Values,Memory (MB)
+Customers,10000,14,0,0,7.19
+Products,2000,11,0,0,0.63
+Suppliers,500,8,0,0,0.24
+Inventory,5000,9,0,0,1.7
+Orders,100000,11,0,0,30.5
+Payments,100000,7,0,0,31.71
+Reviews,20000,8,0,0,8.07
